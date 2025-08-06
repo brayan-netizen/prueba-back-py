@@ -42,7 +42,7 @@ uvicorn app.main:app --reload
 ```
 
 La API estará disponible en:  
-📍 http://127.0.0.1:8000 o en api publica https://prueba-back-py.onrender.com/ cambiala segun su uso
+📍 http://127.0.0.1:8000 o en api publica https://prueba-back-py.onrender.com/ cámbiala según su uso
 
 Documentación interactiva:  
 📘 Swagger UI → http://127.0.0.1:8000/docs  
@@ -171,7 +171,7 @@ set PYTHONPATH=.
 pytest tests/
 ```
 
-### En Windows CMD:
+### En Windows BASH:
 
 ```bash
 export PYTHONPATH=.
